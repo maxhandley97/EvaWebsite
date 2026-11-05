@@ -81,6 +81,8 @@
     margin-right: 1rem;
   }
   .offer-box {
+    width: 100%;
+    box-sizing: border-box;
     background: #fffbea;
     border-radius: 12px;
     padding: .7rem;
@@ -412,6 +414,7 @@
 .b-shiatsu-text {
     max-width: 600px; /* Keeps text from expanding too much */
     opacity: 0;
+    width: 100%
     transform: translateY(20px);
     animation: fadeInUp 1s forwards;
 }
@@ -952,15 +955,18 @@
       font-size: 0.75rem;
     }
 
-  .courses-container {
-    flex-direction: column;
-    margin-left: 0;          /* 👈 removes right push */
-    align-items: center;     /* 👈 centers cards */
-    width: 100%;
-  }
-  .home-title {
-    margin-top: 45rem;
-  }
+    .courses-container {
+      flex-direction: column;
+      margin-left: 0;
+      margin-right: 0;
+      padding: 0 1rem;
+      align-items: center;
+      width: 100%;
+      box-sizing: border-box;
+    } 
+    .home-title {
+      margin-top: 45rem;
+    }
 
 
     .home-text-content h3 {
@@ -1092,6 +1098,27 @@
     }
     .home-title-box h3 {
         font-size: 1.5rem;
+    }
+    .shiatsu-box {
+        width: 90%;
+        max-width: 350px;
+        box-sizing: border-box;
+    }
+
+    .shiatsu-box p {
+        max-width: 100%;
+        overflow-wrap: break-word;
+    }
+
+    .aktueller-box {
+    width: 90%;
+    max-width: 350px;
+    box-sizing: border-box;
+    }
+
+    .aktueller-box p {
+        max-width: 100%;
+        overflow-wrap: break-word;
     }
 }
 

@@ -69,7 +69,7 @@ const Behandlung = () => {
           transition={{ type: "spring", stiffness: 80, damping: 25, delay: 0.2 }}
           
         >
-          <div
+          {/* <div
             className="praxisinfo-card"
             onClick={() => {
               document.getElementById("praxisinfo")?.scrollIntoView({
@@ -84,7 +84,7 @@ const Behandlung = () => {
             <span className="praxisinfo-card-link">
               Hier klicken für mehr Infos →
             </span>
-          </div>
+          </div> */}
           <h3>Willkommen</h3>
           <h4>bei Eva Kluge</h4>
           
@@ -200,19 +200,10 @@ const Behandlung = () => {
           <div className="praxisinfo-contact">
 
             <p>
-              <strong>📍 Ort und Anmeldung:</strong><br />
-              Praxis Horstweg 32<br />
-              14059 Berlin
-            </p>
-
-            <p>
               evakluge.praxis@yahoo.com<br />
               0174 539 94 57
             </p>
-
-            <p className="praxisinfo-free">
-              Keine Kosten
-            </p>
+        
 
           </div>
 
@@ -260,12 +251,6 @@ const Behandlung = () => {
                   <hr />
 
                   <hr />
-
-                  <p>
-                    <strong>📍 Ort und Anmeldung:</strong><br />
-                    Praxis Horstweg 32<br />
-                    14059 Berlin
-                  </p>
 
                   <p>
                     <strong>ℹ️ Mehr Infos:</strong><br />
@@ -338,28 +323,21 @@ const Behandlung = () => {
 
             <div className="shiatsu-info">
 
-           
-            <div className='r-g'>
+                <div className='r-g'>
 
                   <div className="info-block">
-                    <p><strong>📍 Ort und Anmeldung:</strong></p>
                     <p>
-                      Praxis Horstweg 32<br />
-                      14059 Berlin
-                    </p>
-
-                    <p>
-                      <a href="mailto:evakluge.praxis@yahoo.com">
-                        evakluge.praxis@yahoo.com
-                      </a>
-                      <br />
-                      0174 53 99 457
+                        <a href="mailto:evakluge.praxis@yahoo.com">
+                            evakluge.praxis@yahoo.com
+                        </a>
+                        <br />
+                        0174 53 99 457
                     </p>
                   </div>
 
                   
 
-                  </div>
+                </div>
 
             </div>
 
@@ -400,6 +378,7 @@ const Behandlung = () => {
                     title="Für wen ist der Kurs?"
                     items={[
                       "Eltern mit Babys (2–12 Monate)",
+                      "Schwangerschaft – ab dem 4. Monat",
                       "Eltern, die die Bindung stärken möchten",
                       "Babys, deren Entwicklung gefördert werden soll"
                     ]}
@@ -425,20 +404,6 @@ const Behandlung = () => {
                     Verdauung.
                   </p>
 
-                  <div className="shiatsu-info">
-
-                    
-
-                    <div className="info-block">
-                      <p><strong>📍 Ort und Anmeldung:</strong></p>
-                      <p>
-                        Enna-Herzraum<br />
-                        Seelingstr. 32<br />
-                        14059 Berlin
-                      </p>
-                    </div>
-
-                  </div>
 
                   <p className="shiatsu-cta">
                     <strong>Anmeldung:</strong><br />
