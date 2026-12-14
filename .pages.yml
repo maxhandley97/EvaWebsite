@@ -11,27 +11,37 @@ content:
       list: true
       fields:
           - name: id
-            label: ID
-            type: string
+            type: uuid
+            hidden: true
+            options:
+                editable: false
+
           - name: title
             label: Kurstitel
             type: string
             required: true
+
           - name: subtitle
             label: Untertitel
             type: string
+
           - name: description
             label: Beschreibung
             type: text
+
           - name: dates
             label: Termine
             type: text
+
           - name: price
             label: Preise
             type: text
+
           - name: image
             label: Foto
             type: image
-          - name: registration
-            label: Anmeldung
-            type: text
+
+          - name: publishedAt
+            label: Veröffentlichungsdatum
+            type: date
+            default: ""

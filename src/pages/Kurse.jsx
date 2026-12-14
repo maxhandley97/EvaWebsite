@@ -2,8 +2,16 @@
 import React from 'react'
 import './Kurse.css'
 import courses from '../data/courses.json'
+import { Link } from 'react-router-dom'
 
 const Kurse = () => {
+
+    const sortedCourses = [...courses].sort((a, b) => {
+        const dateA = a.publishedAt ? new Date(a.publishedAt).getTime() : 0
+        const dateB = b.publishedAt ? new Date(b.publishedAt).getTime() : 0
+
+        return dateB - dateA
+    })
     return (
         <div className="kurse-page">
             <h1>Kurse und Preise</h1>
@@ -16,7 +24,7 @@ const Kurse = () => {
                 {courses.length === 0 ? (
                     <p>Zurzeit sind keine Kurse verfügbar.</p>
                 ) : (
-                    courses.map((course) => (
+                    sortedCourses.map((course) => (
                         <article className="kurs-entry" key={course.id}>
                             <div className="kurs-content">
                                 <h2>{course.title}</h2>
@@ -43,11 +51,9 @@ const Kurse = () => {
                                     </p>
                                 )}
 
-                                {course.registration && (
-                                    <p>
-                                        <strong>Anmeldung:</strong> {course.registration}
-                                    </p>
-                                )}
+                                <Link to="/contact" className="kurs-anmeldung">
+                                    Anmeldung
+                                </Link>
                             </div>
 
                             {course.image && (

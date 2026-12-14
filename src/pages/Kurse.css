@@ -1,3 +1,8 @@
+
+/* ================================
+   MAIN PAGE
+================================ */
+
 .kurse-page {
     max-width: 1100px;
     margin: 120px auto 60px;
@@ -8,5 +13,198 @@
     text-align: center;
     font-family: "Lora", serif;
     font-size: 2.5rem;
-    margin-bottom: 2rem;
+    margin-bottom: 1rem;
+}
+
+.kurse-intro {
+    text-align: center;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 4rem;
+}
+
+
+
+.kurs-anmeldung {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.7rem 1.5rem;
+    background-color: #CDAB81;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 3px;
+    transition: background-color 0.3s ease;
+}
+
+.kurs-anmeldung:hover {
+    background-color: #8c765e;
+    color: #fff;
+}
+
+
+/* ================================
+   COURSE LIST
+================================ */
+
+.kurse-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.kurs-entry {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    padding: 3rem 0;
+    border-bottom: 1px solid #CDAB81;
+}
+
+.kurs-entry:first-child {
+    padding-top: 0;
+}
+
+.kurs-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.kurs-entry h2 {
+    font-family: "Lora", serif;
+    font-size: 2rem;
+    font-weight: 400;
+    margin-bottom: 0.7rem;
+    color: #333;
+}
+
+.kurs-entry h3 {
+    font-family: "Lora", serif;
+    font-size: 1.2rem;
+    font-weight: 400;
+    margin-bottom: 1.2rem;
+    color: #8c765e;
+}
+
+.kurs-description {
+    white-space: pre-line;
+    line-height: 1.9;
+    margin-bottom: 1.5rem;
+}
+
+.kurs-entry p {
+    line-height: 1.8;
+    margin-bottom: 0.8rem;
+}
+
+.kurs-entry strong {
+    font-weight: 600;
+}
+
+
+/* ================================
+   COURSE IMAGES
+================================ */
+
+.kurs-image {
+    width: 40%;
+    max-width: 400px;
+    height: 280px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 3px;
+    flex-shrink: 0;
+}
+
+
+/* ================================
+   TABLET
+================================ */
+
+@media (max-width: 900px) {
+
+    .kurse-page {
+        padding: 0 1.5rem;
+    }
+
+    .kurs-entry {
+        gap: 2rem;
+        padding: 2.5rem 0;
+    }
+
+    .kurs-entry h2 {
+        font-size: 1.7rem;
+    }
+
+    .kurs-image {
+        width: 38%;
+        height: 240px;
+    }
+}
+
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 600px) {
+
+    .kurse-page {
+        margin-top: 110px;
+        padding: 0 1.2rem;
+    }
+
+    .kurse-page h1 {
+        font-size: 2rem;
+    }
+
+    .kurse-intro {
+        font-size: 1rem;
+        margin-bottom: 2.5rem;
+    }
+
+    .kurs-entry {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 1.5rem;
+        padding: 2rem 0;
+    }
+
+    .kurs-entry h2 {
+        font-size: 1.6rem;
+    }
+
+    .kurs-entry h3 {
+        font-size: 1.1rem;
+    }
+
+    .kurs-image {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        max-height: 320px;
+        aspect-ratio: 16 / 10;
+    }
+}
+
+
+/* ================================
+   SMALL MOBILE
+================================ */
+
+@media (max-width: 400px) {
+
+    .kurse-page {
+        padding: 0 1rem;
+    }
+
+    .kurse-page h1 {
+        font-size: 1.8rem;
+    }
+
+    .kurs-entry h2 {
+        font-size: 1.45rem;
+    }
+
+    .kurs-entry {
+        padding: 1.7rem 0;
+    }
 }
