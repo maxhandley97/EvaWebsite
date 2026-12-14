@@ -9,6 +9,7 @@ import Behandlung from './pages/Behandlung';
 import Sitzung from './pages/Sitzung';
 import Geschichte from './pages/Geschichte'; 
 import CustomNavbar from './components/Navbar';
+import Kurse from './pages/Kurse'
 import './App.css'
 
 
@@ -25,6 +26,7 @@ const App = () => {
           <Route path="/impressum" element={<Impressum />} />
           <Route path="/datenschutz" element={<Datenschutz />} />
           <Route path="/sitzung" element={<Sitzung />} />
+          <Route path="/kurse" element={<Kurse />} />
         </Routes>
       </main>
       <Footer />

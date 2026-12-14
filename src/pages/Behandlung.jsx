@@ -9,8 +9,7 @@ import ReviewCaro from "../components/ReviewCaro"
 import low6 from "../assets/EvaImages/low6.jpg"
 import low9 from "../assets/EvaImages/low9.jpg"
 import low4 from "../assets/EvaImages/low4.jpg"
-import CourseCard from "../components/CourseCard"
-import { courses } from "../data/courses"
+import Kurse from './Kurse'
 
 
 const offerShiatsu = ['Haben Sie öfter Rückenschmerzen nach der Arbeit?',
@@ -69,26 +68,11 @@ const Behandlung = () => {
           transition={{ type: "spring", stiffness: 80, damping: 25, delay: 0.2 }}
           
         >
-          {/* <div
-            className="praxisinfo-card"
-            onClick={() => {
-              document.getElementById("praxisinfo")?.scrollIntoView({
-                behavior: "smooth"
-              })
-            }}
-          >
-            <span className="praxisinfo-card-title">
-              Praxisinfo – kommende Termine
-            </span>
 
-            <span className="praxisinfo-card-link">
-              Hier klicken für mehr Infos →
-            </span>
-          </div> */}
           <h3>Willkommen</h3>
           <h4>bei Eva Kluge</h4>
           
-          <p className='home-p'>
+          <p className='home-p'>praxisinfo
             Ihrer Ansprechpartnerin für die asiatischen Behandlungsmethoden
             Shiatsu und Jin Shin Jyutsu.
             <br />
@@ -104,17 +88,6 @@ const Behandlung = () => {
           >
             Kontakt
           </motion.button>
-
-          <div className="courses-container">
-            {courses.map((course) => (
-              <CourseCard
-                key={course.id}
-                course={course}
-              />
-            ))}
-          </div>
-        
-
          
         </motion.div>
 
@@ -178,37 +151,6 @@ const Behandlung = () => {
         </div>
       </div>
 
-        {/* --- Praxisinfo --- */}
-      {/* --- Praxisinfo --- */}
-        <div className="praxisinfo" id="praxisinfo">
-
-        <div className="praxisinfo-title">
-          <h3>Praxisinfo</h3>
-          <p>Informationsveranstaltungen in der Praxis</p>
-        </div>
-
-        <div className="praxisinfo-box">
-
-          <p className="praxisinfo-intro">
-            Bei Tee und Keksen informiere ich Sie über das Angebot meiner Praxis:
-          </p>
-
-          <p className="praxisinfo-methods">
-            Shiatsu · Jin Shin Jyutsu · Faszientraining · Babymassage
-          </p>
-
-          <div className="praxisinfo-contact">
-
-            <p>
-              evakluge.praxis@yahoo.com<br />
-              0174 539 94 57
-            </p>
-        
-
-          </div>
-
-        </div>
-        </div>
 
       {/* --- Image Break --- */}
       <div className='b-middle'>

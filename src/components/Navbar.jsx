@@ -28,10 +28,12 @@ const CustomNavbar = () => {
           <Nav>
             {[
               { path: "/", label: "Behandlungsmethoden" },
+              { path: "/kurse", label: "Kurse und Preise" },
               { path: "/about", label: "Über mich" },
               { path: "/geschichte", label: "Geschichte der Methoden" },
               { path: "/sitzung", label: "Kosten" },
               { path: "/contact", label: "Kontakt" }
+              
             ].map(({ path, label }) => (
               <Nav.Link
                 key={path}
