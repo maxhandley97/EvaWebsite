@@ -584,6 +584,99 @@
     text-align: center;
     color: #333;
   }
+
+
+  /* --- Latest Course Preview --- */
+
+.latest-course-preview {
+    display: block;
+    max-width: 850px;
+    width: calc(100% - 3rem);
+    margin: 2rem auto 3rem;
+    padding: 2rem;
+    box-sizing: border-box;
+
+    background-color: #fffbea;
+    border: 2px solid #e5c100;
+    border-radius: 10px;
+
+    color: #333;
+    text-decoration: none;
+    text-align: center;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.latest-course-preview:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+    color: #333;
+}
+
+.latest-course-label {
+    display: block;
+    font-family: "Lato", sans-serif;
+    font-size: 0.9rem;
+    color: #a67800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 0.7rem;
+}
+
+.latest-course-content h3 {
+    font-family: "Lora", serif;
+    font-size: 1.8rem;
+    font-weight: 400;
+    margin: 0 0 0.7rem;
+}
+
+.latest-course-content h4 {
+    font-family: "Lora", serif;
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: #8c765e;
+    margin-bottom: 1rem;
+}
+
+.latest-course-content p {
+    font-family: "Roboto Slab", serif;
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-bottom: 1.2rem;
+}
+
+.latest-course-link {
+    display: inline-block;
+    font-family: "Lato", sans-serif;
+    font-weight: 600;
+    color: #8a6a00;
+}
+
+/* Avoid the existing negative title margin overlapping the preview */
+.latest-course-preview + .home-title {
+    margin-top: 0;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .latest-course-preview {
+        width: calc(100% - 2rem);
+        padding: 1.5rem 1rem;
+        margin: 1.5rem auto 2rem;
+    }
+
+    .latest-course-content h3 {
+        font-size: 1.5rem;
+    }
+
+    .latest-course-content h4 {
+        font-size: 1.1rem;
+    }
+
+    .latest-course-content p {
+        font-size: 0.95rem;
+    }
+}
   
   /* Responsive layout (same as Faszien) */
   @media (max-width: 1070px) {
@@ -788,15 +881,15 @@
 
 }
 
-
 @media (max-width: 590px) {
     .home-p {
         margin: 0 1rem;
     }
+
     .offers-container {
         margin-right: 1rem;
     }
-
+}
 
 @media (max-width: 480px) {
     .home-text-content button {

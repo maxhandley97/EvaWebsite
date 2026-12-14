@@ -3,13 +3,13 @@ import './Behandlung.css'
 import AnimatedList from '../components/AnimatedList'
 import low3 from "../assets/EvaImages/low3.jpg"
 import evabeach from "../assets/EvaImages/eva-beach.jpg"
-import { useNavigate } from "react-router-dom"
+import { Link, useNavigate } from "react-router-dom"
 import { motion } from "framer-motion"
 import ReviewCaro from "../components/ReviewCaro"
 import low6 from "../assets/EvaImages/low6.jpg"
 import low9 from "../assets/EvaImages/low9.jpg"
 import low4 from "../assets/EvaImages/low4.jpg"
-import Kurse from './Kurse'
+import courses from '../data/courses.json'
 
 
 const offerShiatsu = ['Haben Sie öfter Rückenschmerzen nach der Arbeit?',
@@ -54,7 +54,13 @@ const faszienFuerWen = [
 ];
 
 const Behandlung = () => {
-  const navigate = useNavigate()
+  
+  const latestCourse = [...courses].sort((a, b) => {
+    const dateA = a.publishedAt ? new Date(a.publishedAt).getTime() : 0
+    const dateB = b.publishedAt ? new Date(b.publishedAt).getTime() : 0
+
+    return dateB - dateA
+})[0]
 
   return (
     <div className=''>
@@ -100,6 +106,27 @@ const Behandlung = () => {
           transition={{ delay: 0 }}
         />
       </div>
+            {latestCourse && (
+        <Link to="/kurse" className="latest-course-preview">
+            <div className="latest-course-content">
+                <span className="latest-course-label">Aktuelles aus der Praxis</span>
+
+                <h3>{latestCourse.title}</h3>
+
+                {latestCourse.subtitle && (
+                    <h4>{latestCourse.subtitle}</h4>
+                )}
+
+                {latestCourse.description && (
+                    <p>{latestCourse.description}</p>
+                )}
+
+                <span className="latest-course-link">
+                    Alle Kurse und Termine ansehen →
+                </span>
+            </div>
+        </Link>
+      )}
 
       {/* --- Title Section --- */}
       <div className='home-title'>
